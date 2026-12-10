@@ -45,18 +45,23 @@ for game_id in range(1, 6):
     home_points = random.randint(105, 119)
     away_points = random.randint(105, 119)
 
+    home_result = "Win" if home_points > away_points else "Loss"
+    away_result = "Win" if away_points > home_points else "Loss"
+
     rows.append({
         'game_id': game_id,
         'team': home_team,
         'opponent': away_team,
-        'points': home_points
+        'points': home_points,
+        'result': home_result
     })
 
     rows.append({
             'game_id': game_id,
             'team': away_team,
             'opponent': home_team,
-            'points': away_points
+            'points': away_points,
+            'result': away_result
     })
 
 df = pd.DataFrame(rows)
