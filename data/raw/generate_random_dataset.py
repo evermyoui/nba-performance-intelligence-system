@@ -35,3 +35,12 @@ nba_teams = [
     "Utah Jazz",
     "Washington Wizards",
 ]
+
+rows = []
+
+for game_id in range(1, 6):
+
+    home_team, away_team = random.sample(nba_teams, 2)
+
+    home_points = random.randint(105, 119)
+    away_points = random.randint(105, 119)
