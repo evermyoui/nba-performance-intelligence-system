@@ -44,3 +44,21 @@ for game_id in range(1, 6):
 
     home_points = random.randint(105, 119)
     away_points = random.randint(105, 119)
+
+    rows.append({
+        'game_id': game_id,
+        'team': home_team,
+        'opponent': away_team,
+        'points': home_points
+    })
+
+    rows.append({
+            'game_id': game_id,
+            'team': away_team,
+            'opponent': home_team,
+            'points': away_points
+    })
+
+df = pd.DataFrame(rows)
+
+print(df)
