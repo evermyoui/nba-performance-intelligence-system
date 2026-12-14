@@ -13,4 +13,9 @@ def calculate_basketball_metrics(df_cleaned):
         df_cleaned['three_pointers_made'].div(df_cleaned['three_pointers_attempted'].where(df_cleaned['three_pointers_attempted'] != 0)).mul(100)
     )
 
+    # points per minute
+    df_cleaned['ppm'] = (
+        df_cleaned['points'].div(df_cleaned['minutes_played'].where(df_cleaned['minutes_played'] != 0))
+    )
+
     return df_cleaned.round(2)
