@@ -24,4 +24,7 @@ def calculate_basketball_metrics(df_cleaned):
         .div(2 * (df_cleaned['field_goals_attempted'] + 0.44 * df_cleaned['free_throws_attempted']))
         .mul(100)
 )
-    return df_cleaned.round(2)
+    metric_cols = ['fg_pct', '3pt_pct', 'ppm', 'ts_pct']
+    df_cleaned[metric_cols] = df_cleaned[metric_cols].round(2)
+
+    return df_cleaned
