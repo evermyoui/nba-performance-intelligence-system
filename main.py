@@ -8,7 +8,7 @@ from src.cleaning import (
 )
 
 RAW_PATH = './data/raw/nba_player_games_raw.csv'
-CLEANED_PATH = '.data/cleaned/nba_player_games_cleaned.csv'
+CLEANED_PATH = './data/cleaned/nba_player_games_cleaned.csv'
 
 df_data_load = load_stats_data(RAW_PATH)
 
