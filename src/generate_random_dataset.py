@@ -21,23 +21,73 @@ TEAMS = [
 ]
 
 FIRST_NAMES = [
-    "Marcus", "Jalen", "Devin", "Tyrese", "Malik", "Darius", "Isaiah", "Caleb",
-    "Andre", "Terrence", "Jordan", "Cameron", "Xavier", "Brandon", "Elijah",
-    "Trevor", "Lamar", "Dominic", "Nolan", "Reggie", "Kendrick", "Miles",
-    "Julian", "Corey", "Damon",
+    "John",
+    "Bob",
+    "Jim",
+    "Mike",
+    "Chris",
+    "Bill",
+    "Joe",
+    "Tom",
+    "George",
+    "Larry",
+    "Paul",
+    "Kevin",
+    "Michael",
+    "Don",
+    "Jack",
+    "Ed",
+    "Dave",
+    "Jeff",
+    "Mark",
+    "Tony",
+    "Dick",
+    "James",
+    "Greg",
+    "Johnny",
+    "Ron",
+    "Al",
+    "Gary",
+    "Anthony",
+    "David",
+    "Frank",
+    "Fred",
+    "Eric",
+    "Robert",
+    "Ben",
+    "Charles",
+    "Keith",
+    "Jerry",
+    "Kenny",
+    "Marcus",
+    "Matt",
+    "Brian",
+    "Charlie",
+    "Derrick",
+    "Josh",
+    "Ken",
+    "Ray",
+    "Reggie",
+    "Gene",
+    "Phil",
 ]
 LAST_NAMES = [
-    "Washington", "Carter", "Bryant", "Holloway", "Mitchell", "Reynolds",
-    "Sanders", "Whitfield", "Hayes", "Dawson", "Brooks", "Coleman", "Fields",
-    "Graham", "Hudson", "Jennings", "Kimble", "Lawson", "Monroe", "Nash",
-    "Okafor", "Pruitt", "Quincy", "Rollins", "Stokes", "Tillman", "Underwood",
-    "Vaughn", "Whitaker", "Young",
+    "Williams", "Johnson", "Jones", "Smith", "Brown",
+    "Davis", "Jackson", "Miller", "West", "Robinson",
+    "Green", "Thomas", "Thompson", "Harris", "White",
+    "Martin", "Anderson", "Taylor", "Moore", "Wilson",
+    "Walker", "Young", "Allen", "King", "Wright",
+    "Scott", "Hill", "Adams", "Baker", "Nelson",
+    "Carter", "Mitchell", "Roberts", "Turner", "Phillips",
+    "Campbell", "Parker", "Evans", "Edwards", "Collins",
+    "Stewart", "Morris", "Murphy", "Cook", "Rogers",
+    "Morgan", "Cooper", "Reed", "Bailey", "Howard"
 ]
 
-ROSTER_SIZE = 10          # 5 starters + 5 bench players per team
-NUM_DAYS = 40
+ROSTER_SIZE = 12          # 5 starters + 5 bench players per team
+NUM_DAYS = 174
 GAMES_PER_DAY = 7
-SEASON_START = date(2025, 10, 22)
+SEASON_START = date(2026, 10, 22)
 
 # Build unique player names, then lock each player to ONE team.
 all_names = [f"{f} {l}" for f in FIRST_NAMES for l in LAST_NAMES]
