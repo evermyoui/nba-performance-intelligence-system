@@ -1,4 +1,5 @@
 import pandas as pd
+import os
 
 def clean_stats_data(df):
     df = df.copy()
@@ -36,3 +37,14 @@ def clean_stats_data(df):
         )
 
     return df
+
+def save_clean_data(
+    df,
+    cleaned_path,
+    overwrite=False
+):
+    if os.path.exists(cleaned_path) and not overwrite:
+         return
+
+    os.makedirs(os.path.dirname(cleaned_path), exist_ok=True)
+    df.to_csv(cleaned_path, index= False)
