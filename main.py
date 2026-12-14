@@ -3,9 +3,11 @@ from src.data_loader import (
 )
 
 from src.cleaning import (
-    clean_stats_data
+    clean_stats_data, 
 )
 
-df_data_load = load_stats_data('./data/raw/nba_player_games_raw.csv')
+RAW_PATH = './data/raw/nba_player_games_raw.csv'
+
+df_data_load = load_stats_data(RAW_PATH)
 
 df_data_clean = clean_stats_data(df_data_load)
