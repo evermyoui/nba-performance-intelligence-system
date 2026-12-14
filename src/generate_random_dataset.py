@@ -161,13 +161,5 @@ for day in range(NUM_DAYS):
         game_id += 1
 
 df = pd.DataFrame(records)
-print(df[['player_name','game_date', 'points']].sort_values('points', ascending=False))
 
-# ---------------------------------------------------------------
-# Step 4: Save the raw dataset
-# ---------------------------------------------------------------
 df.to_csv("data/raw/nba_player_games_raw.csv", index=False)
-
-print(f"Saved {len(df)} records to nba_player_games_raw.csv")
-print(f"Players: {df['player_id'].nunique()} | Teams: {df['team'].nunique()} | "
-      f"Dates: {df['game_date'].nunique()}")
