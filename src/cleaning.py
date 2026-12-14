@@ -30,7 +30,7 @@ def clean_stats_data(df):
         )
 
     for col in numeric_columns:
-            df[col] = pd.to_datetime(
+            df[col] = pd.to_numeric(
                 df[col],
                 errors='coerce'
         )
