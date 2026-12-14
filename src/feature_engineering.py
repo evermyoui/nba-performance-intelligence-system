@@ -18,4 +18,10 @@ def calculate_basketball_metrics(df_cleaned):
         df_cleaned['points'].div(df_cleaned['minutes_played'].where(df_cleaned['minutes_played'] != 0))
     )
 
+    # True shooting percentage
+    df_cleaned['ts_pct'] = (
+        df_cleaned['points']
+        .div(2 * (df_cleaned['field_goals_attempted'] + 0.44 * df_cleaned['free_throws_attempted']))
+        .mul(100)
+)
     return df_cleaned.round(2)
