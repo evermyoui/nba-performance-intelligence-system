@@ -15,11 +15,11 @@ def eda(df_cleaned):
     print('Minutes out of range:', (~df_cleaned['minutes_played'].between(0, 48)).sum())
 
     num_cols = ['minutes_played', 'points', 'rebounds', 'assists', 'steals', 'blocks', 'turnovers']
-    df_cleaned[num_cols].hist(bins=20, figsize=(14, 8))
-    plt.tight_layout()
+    # df_cleaned[num_cols].hist(bins=20, figsize=(14, 8))
+    # plt.tight_layout()
     # plt.show()
 
-    sns.boxplot(data=df_cleaned[num_cols], orient='h')
+    # sns.boxplot(data=df_cleaned[num_cols], orient='h')
     # plt.show()
 
     player_stats = (
@@ -34,3 +34,6 @@ def eda(df_cleaned):
         .sort_values('avg_points', ascending=False)
     )
     print(player_stats.head(10))
+
+    sns.scatterplot(data=df_cleaned, x='minutes_played', y='points', alpha=0.3)
+    plt.show()
