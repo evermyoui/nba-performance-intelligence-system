@@ -17,7 +17,20 @@ def eda(df_cleaned):
     num_cols = ['minutes_played', 'points', 'rebounds', 'assists', 'steals', 'blocks', 'turnovers']
     df_cleaned[num_cols].hist(bins=20, figsize=(14, 8))
     plt.tight_layout()
-    plt.show()
+    # plt.show()
 
     sns.boxplot(data=df_cleaned[num_cols], orient='h')
-    plt.show()
+    # plt.show()
+
+    player_stats = (
+    df_cleaned
+        .groupby(['player_id', 'player_name'])
+        .agg(
+          games=('game_id', 'count'), 
+          avg_points=('points', 'mean'), 
+          avg_minutes=('minutes_played', 'mean')
+        )
+        .query('games >= 10')
+        .sort_values('avg_points', ascending=False)
+    )
+    print(player_stats.head(10))
