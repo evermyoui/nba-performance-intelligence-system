@@ -36,4 +36,16 @@ def eda(df_cleaned):
     print(player_stats.head(10))
 
     sns.scatterplot(data=df_cleaned, x='minutes_played', y='points', alpha=0.3)
-    plt.show()
+    # plt.show()
+
+    sns.heatmap(df_cleaned[
+        num_cols + ['field_goals_attempted', 'free_throws_attempted']
+        ].corr(), annot=True, fmt='.2f', cmap='coolwarm')
+    # plt.show()
+
+    df_cleaned.groupby(
+        'game_date')['points'].mean(
+        ).plot(
+            figsize=(10, 4)
+      )
+    # plt.show()
